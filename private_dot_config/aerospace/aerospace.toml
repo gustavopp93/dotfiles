@@ -97,10 +97,7 @@ alt-f = 'fullscreen'
 
 [[on-window-detected]]
 if.app-id = 'com.superlogical.rex'
-run= [
-  "layout floating",
-  "move-node-to-workspace 1"
-]
+run = 'move-node-to-workspace 1'
 
 [[on-window-detected]]
 if.app-id = 'com.vivaldi.Vivaldi'
